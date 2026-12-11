@@ -1,0 +1,6 @@
+{
+  "name": "Kroma Lab",
+  "description": "AI photo enhancement studio with automatic color grading, side-by-side comparison, and full-resolution download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

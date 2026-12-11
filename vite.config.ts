@@ -5,6 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
+  base: '/Photo-enhancement/'
   return {
     plugins: [base:'/Photo-enhancement/'
       react(),
